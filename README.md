@@ -24,7 +24,6 @@ Plans pay for the automation tool only. They do **not** mean unlimited generatio
 
 | | **Basic** | **Lite** | **Plus** | **Max** |
 |---|---|---|---|---|
-| Price (1 month / 6 months / 1 year) | Free | $3 / $15 / $30 | $5 / $25 / $50 | $10 / $50 / $100 |
 | Threads | 1 | 10 | 10 | up to 1000 |
 | Prompt lines | 5 | Unlimited | Unlimited | Unlimited |
 | Tasks in the queue | 1 | 10 | 10 | Unlimited |
@@ -36,8 +35,8 @@ Plans pay for the automation tool only. They do **not** mean unlimited generatio
 | Character library, Gemini watermark removal | Yes | Yes | Yes | Yes |
 | G-Labs Studio desktop app | No | No | Plus | Max (incl. Webhook API) |
 
-- **How to buy:** inside the extension, click the plan badge in the top bar → **Upgrade**. Pay with PayPal, USDT/Binance, or VietQR bank transfer (Vietnamese banks only). The plan activates on the Google account you signed in with; press **Refresh status** after 1-3 minutes.
-- 6 months cost the same as 5 months, a year the same as 10. Upgrading Plus → Max mid-term charges only the difference for the days left.
+- **How to buy:** inside the extension, click the plan badge in the top bar → **Upgrade**. Prices are shown there, and you pay there too. Plans last 1 month, 6 months or 1 year. The plan activates on the Google account you signed in with; press **Refresh status** after 1-3 minutes.
+- Upgrading Plus → Max mid-term charges only the difference for the days left.
 - **One device at a time:** signing in on another device signs the old session out.
 - 4K video needs Lite or higher **and** a Google Flow Ultra account.
 - Refunds: within 24 hours of payment, see the [Refund Policy](https://duckspace.net/refunds.html#en). Try the free Basic plan first.
